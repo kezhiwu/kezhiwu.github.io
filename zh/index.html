@@ -28,7 +28,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Geist,-apple-s
 @font-face{font-family:"KW Fang";src:url(../fonts/fang-600.woff2) format("woff2");font-weight:500 900;font-display:swap}
 @font-face{font-family:"KW Fang Title";src:url(../fonts/fang-title.woff2) format("woff2");font-weight:400 900;font-display:swap}
 body{font-family:"KW Fang","STFangsong","FangSong",serif;font-size:19px;line-height:1.75;-webkit-font-smoothing:auto}
-header b,footer .mail{font-family:Geist,sans-serif}
+header b{font-family:Geist,sans-serif}
 h1,h2,output,.say2,.vers b,.nums dt{font-family:"KW Fang Title","STFangsong","FangSong",serif;font-weight:400!important;letter-spacing:.01em!important}
 .say .k.mk2{text-indent:-.43em}.mk{text-indent:-.43em}.lead,.hi p{text-wrap:balance}
 h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}ul,ol{list-style:none}img,svg{display:block;max-width:100%}img{height:auto}a{color:inherit}button{font:inherit;color:inherit}
@@ -267,15 +267,21 @@ h4{margin:0;font-size:19px;font-weight:600;line-height:1.35;letter-spacing:-.01e
 
 <article class="case in" id="c-about" hidden><div class="head"><a class="back" href="#work">全部作品</a><h1>关于我</h1><p class="lead">我叫吴可知，在多伦多大学读数学和历史。这个网站放我做过的作品，以后有新的会继续加进来。</p></div>
 <div class="talk">
-<section class="body"><h2>我喜欢做什么</h2><div><p>我喜欢把复杂的内容整理得容易看懂。《分合》要把几百个人物放进一块手机屏幕，《水经注》地图把一段古文变成可以点开的八个地点，《骆驼祥子》把四个人写的文章排成了一本杂志。</p></div></section>
-<section class="body"><h2>为什么做《分合》</h2><div><p>我想做一款历史策略游戏，有《欧陆风云4》的国家经营、《十字军之王3》的人物互动和《钢铁雄心4》的战争。选三国，是因为这个时代我熟悉，也在意。</p><p>它不是历史模拟器，我更看重好不好玩，所以除了真实的历史事件，也放进了《演义》里的名场面。</p></div></section>
+<section class="body"><h2>我学什么</h2><div><p>历史方面，我主要写中国史。这几个作品从汉末、北魏、北宋一直到民国和 1949 年以后。中文史料我直接读原文，再对照英文研究。</p><p>数学方面，我学线性代数、微分方程、复变函数和几何。做证明时，每一步都要有依据，这个习惯写历史论文时也用得上。</p></div></section>
+<section class="body"><h2>作品的来历</h2><div><p>黄河地图和六塔河那篇论文出自同一门课，东亚环境史。两个作品写的都是黄河，地图讲古人怎么记录它，论文讲朝廷怎么治理它。</p><p>《骆驼祥子》杂志是中国近现代史课的小组作业，四篇技术论文是在计算机与社会这门课上写的。《分合》不是作业，是我自己想做的。</p></div></section>
 <section class="body"><h2>我怎么看史料</h2><div><p>读一份史料，我会先看是谁写的、为什么写。欧阳修的奏疏是为了阻止六塔河工程，他的数字要小心使用，但他对泥沙的分析仍然有价值。</p><p>刚开始做《水经注》地图时，我只想找到每座山在哪里。后来我更想知道，郦道元为什么会把互相矛盾的说法都写下来。</p><p>学数学对这件事也有帮助。看到一个结论，我会先检查它的前提。</p></div></section>
-<section class="body"><h2>我怎么看 AI</h2><div><p>我会用 AI 做东西。《分合》的代码由 AI 写，设计由我决定，每个版本由我测试。我也写过几篇论文，讨论它带来的问题。</p><p>我最关心的是用 AI 给人打分或者筛选人的情况。标准总是由某些人定的，被影响的人应该能得到解释，决定错了也应该能改。</p></div></section>
+<section class="body"><h2>我为什么关心 AI</h2><div><p>我开始关心这个问题，是因为写司机监控那篇论文。公司说装摄像头是为了安全，但怎么打分也由公司决定，司机不一定有地方申诉。后来我又写了招聘算法和生成式 AI 的成本。</p><p>我自己也用 AI。《分合》的代码是 AI 写的，设计由我决定，每个版本由我测试。</p></div></section>
 </div>
 </article>
 
-<style>footer{border-top:1px solid var(--rule)}footer .in{padding-block:clamp(56px,7vw,96px) 48px;display:grid;gap:clamp(36px,5vw,64px)}footer .mail{display:inline-block;font-size:clamp(20px,4.4vw,48px);font-weight:600;letter-spacing:-.035em;line-height:1.2;text-decoration-thickness:2px;text-underline-offset:.16em;margin-top:10px;overflow-wrap:anywhere}footer .mail:hover{text-decoration-color:var(--red)}.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px;color:var(--soft)}.end a{min-height:44px;display:inline-flex;align-items:center}</style>
-<footer id="contact"><div class="in"><div><p class="soft">联系方式</p><a class="mail" href="mailto:wu.kezhi@outlook.com">wu.kezhi@outlook.com</a></div><div class="end"><a href="https://github.com/kezhiwu">GitHub</a><span style="align-self:center">© 2026 Kezhi Wu 吴可知</span></div></div></footer>
+<article class="case in" id="c-contact" hidden><div class="head"><a class="back" href="#work">全部作品</a><h1>联系</h1><p class="lead">写邮件最方便，中文英文都可以。</p></div>
+<dl class="reach"><div><dt>邮箱</dt><dd><a id="mail" href="mailto:wu.kezhi@outlook.com">wu.kezhi@outlook.com</a></dd><dd class="do"><button type="button" id="copy" aria-live="polite">复制</button></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/kezhiwu">github.com/kezhiwu</a></dd></div></dl>
+</article>
+
+<style>#c-contact{min-height:calc(100dvh - 168px);padding-bottom:clamp(56px,7vw,96px)}.reach{margin:0;max-width:760px;font-size:19px;border-bottom:1px solid var(--rule)}.reach>div{display:grid;grid-template-columns:7em minmax(0,1fr) auto;align-items:center;gap:0 24px;min-height:72px;border-top:1px solid var(--rule)}.reach dt{color:var(--soft)}.reach dd{margin:0;overflow-wrap:anywhere}.reach dd a{font-family:Geist,sans-serif;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--soft)}.reach dd a:hover{text-decoration-color:currentColor}.reach button{min-height:44px;min-width:84px;padding:0 18px;border-radius:22px;border:0;background:var(--wash);color:inherit;font:inherit;font-size:16px;cursor:pointer}.reach button:hover{background:var(--ink);color:var(--bg)}
+@media(max-width:560px){.reach>div{grid-template-columns:minmax(0,1fr) auto;padding:16px 0}.reach dt{grid-column:1/-1;font-size:16px}}
+footer{border-top:1px solid var(--rule)}footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding-block:22px 26px;color:var(--soft);font-size:16px}footer span{margin-right:auto}footer a{min-height:44px;display:inline-flex;align-items:center;color:inherit;text-decoration:none}footer a:hover{color:var(--ink)}</style>
+<footer><div class="in"><span>© 2026 吴可知</span><a href="#contact">联系</a><a href="https://github.com/kezhiwu">GitHub</a></div></footer>
 
 <script>
 {
@@ -321,6 +327,8 @@ document.querySelectorAll('.duo img,.fig img,.rack img').forEach(m=>{m.tabIndex=
 const soft=matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth';
 document.querySelectorAll('[data-to]').forEach(b=>b.onclick=()=>$(b.dataset.to).scrollIntoView({behavior:soft}));
 document.querySelectorAll('.tomap').forEach(b=>b.onclick=()=>{const i=+b.dataset.pin;show(i,1);$('gs').scrollIntoView({behavior:soft,block:'center'});pins[i].focus({preventScroll:true})});
+
+$('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText('wu.kezhi@outlook.com');b.textContent='已复制';setTimeout(()=>b.textContent='复制',2000)}catch{getSelection().selectAllChildren($('mail'))}};
 
 /* one page per project, addressed by the hash */
 const cases={};document.querySelectorAll('.case').forEach(c=>cases[c.id.slice(2)]=c);
